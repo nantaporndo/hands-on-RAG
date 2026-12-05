@@ -1,0 +1,12 @@
+[
+  {"id": "q1", "question": "REPLACE: a simple fact stated once in the document", "answerable": true},
+  {"id": "q2", "question": "REPLACE: a fact on a specific page deep in the document", "answerable": true},
+  {"id": "q3", "question": "REPLACE: a question that needs info from 2 different sections", "answerable": true},
+  {"id": "q4", "question": "REPLACE: a question about a number/date in a table", "answerable": true},
+  {"id": "q5", "question": "REPLACE: same as q1 but paraphrased with different words (synonyms)", "answerable": true},
+  {"id": "q6", "question": "REPLACE: an acronym or exact keyword search (e.g. a product code)", "answerable": true},
+  {"id": "q7", "question": "REPLACE: 'what is the main purpose of this document?'", "answerable": true},
+  {"id": "q8", "question": "REPLACE: on-topic but NOT in the document", "answerable": false},
+  {"id": "q9", "question": "REPLACE: completely off-topic (e.g. 'Who won the 2022 World Cup?')", "answerable": false},
+  {"id": "q10", "question": "REPLACE: a false premise (asks about something the doc contradicts)", "answerable": false}
+]
